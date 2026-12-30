@@ -3,7 +3,7 @@
 
 **Newfoundland and Labrador's Population Is Growing. But Is That Really Good News?**
 
-[🌐 Read the full article in Ukrainian — with charts, insights, and conclusions](https://el-az0ne.github.io/NL-Population-Migration-Analysis/)
+[🌐 Read the full article — with charts, insights, and conclusions](https://el-az0ne.github.io/NL-Population-Migration-Analysis/)
 
 ---
 
@@ -41,11 +41,10 @@ The goal is to understand how natural population change and migration have influ
 - `Notebooks/` — Jupyter Notebook containing the analysis and visualizations
 - `data/raw/` — original datasets
 - `data/processed/` — directory for processed datasets
-- 
-   ## Jupyter Notebooks
-This project is available in two languages:
-- 🇨🇦 **English version:** [View Notebook](Notebooks/01_data_exploration_EN.ipynb)
-- 🇺🇦 **Ukrainian version:** [View Notebook](Notebooks/01_data_exploration_UA.ipynb)
+
+## Jupyter Notebook
+
+[View the full analysis in Jupyter Notebook](Notebooks/01_data_exploration_EN.ipynb)
 
 ## Author
 
